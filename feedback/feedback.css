@@ -1,0 +1,185 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color:navy;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    position: sticky;
+    top: 0; 
+    width: 100%; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: dodgerblue;
+    padding: 15px 5px;
+   
+}
+
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    
+}
+
+.blue-text {
+    color: white;
+    font-size: 40px;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar ul li {
+    display: inline;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: navy;
+    font-size: 20px;
+    font-weight: 500;
+    padding: 10px 15px;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+#active {
+    background-color: yellow;
+    padding: 10px ;
+    border-radius: 5px;
+}
+
+
+#call {
+    color: navy;
+    font-weight: bold;
+}
+
+
+.branch{
+    color: white;
+    font-size: 20px;
+}
+
+.branch label {
+    font-size: 16px;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+.branch select {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    border: 1px solid navy;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.branch select option {
+    font-size: 14px;
+    padding: 10px;
+}
+
+
+
+
+.feedback-form {
+    width: 60%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: dodgerblue;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px ;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+}
+
+h2 {
+    margin-top: 30px;
+    color:white ;
+}
+
+.form-group {
+    margin-bottom: 20px;
+    color: white;
+}
+
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    color: white;
+}
+
+table th, table td {
+    text-align: left;
+    padding: 10px;
+}
+
+table th {
+    color: white;
+}
+
+table td {
+    text-align: center;
+}
+
+input[type="radio"] {
+    margin: 2;
+    
+}
+.submit{
+    display: block;
+    width: 100px;
+    margin: 30px auto 0;
+    padding: 10px 10px;
+    background-color: navy;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+}
+
+
+footer {
+    background-color: dodgerblue;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 14px;
+}
+

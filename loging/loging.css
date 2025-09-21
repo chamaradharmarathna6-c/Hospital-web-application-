@@ -1,0 +1,124 @@
+body{
+    background: url('background.jpg');
+    background-size: cover;
+}
+
+.navbar {
+    position: sticky;
+    top: 0; 
+    width: 100%; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: dodgerblue;
+    padding: 50px 5px;
+   
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    
+}
+
+.blue-text {
+    color: white;
+    font-size: 40px;
+    
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar ul li {
+    display: inline;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: navy;
+    font-size: 20px;
+    font-weight: 500;
+    padding: 10px 15px;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.header-title {
+    text-align: center; 
+    font-family: 'Arial', sans-serif; 
+    font-size: 60px; 
+    color: navy; 
+    text-transform: uppercase; 
+    letter-spacing: 20px;
+       
+}
+
+
+h1 { 
+    display: block;
+    font-size: 30px;
+    margin-top: 67px;
+    margin-bottom: 67px;
+    margin-left: 0;
+    margin-right: 0;
+    font-weight: bolder;
+  }
+
+.form{
+    display: flex;
+    flex-direction: column;
+    height: 600px;
+    width: 450px;
+    border: 1px solid yellow;
+    align-items: center;
+    margin: auto;
+    margin-top: 50px;
+    background-color: dodgerblue;
+    box-shadow: inset -5px -5px black;
+    border-radius: 20px;
+}
+.form h1{
+    color: navy;
+    font-size: 2rem;
+    border-bottom: 4px solid black;
+    margin: 50px;
+}
+.box{
+    padding: 12px;
+    margin: 20px;
+    width: 65%;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    background-color: navy;
+    box-shadow: inset -3px -3px white;
+    color: white;
+    font-size: large;
+    
+}
+#submit{
+    padding: 10px 20px;
+    margin-top: 50px;
+    width: 50%;
+    background-color:navy;
+    color: white;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+    font-size: inherit;
+}
+::placeholder{
+    color: white;
+    opacity:40 ;
+}
+

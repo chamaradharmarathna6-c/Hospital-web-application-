@@ -1,0 +1,149 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url('background1.jpg');
+    background-size: cover;
+    animation: change 10s infinite ease-in-out;
+}
+
+@keyframes change{
+    10%
+    {
+        background-image: url('background2.jpg');
+    }
+    10%
+    {
+        background-image: url('background3.jpg');
+    }
+    
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: dodgerblue;
+    padding: 15px 100px;
+    
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    
+}
+
+.blue-text {
+    color: white;
+    font-size: 40px;
+    font-family: Arial, sans-serif;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar ul li {
+    display: inline;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: navy;
+    font-size: 20px;
+    font-weight: 500;
+    padding: 10px 15px;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+#active {
+    background-color: yellow;
+    padding: 10px ;
+    border-radius: 5px;
+}
+
+
+#call {
+    color: navy;
+    font-weight: bold;
+}
+
+
+
+
+
+
+.Vision {
+    font-size: 30px;
+    text-align: center;
+    color: white;
+    background: navy;
+    border: 1px solid white;
+    border-radius: 18px;
+    padding: 15px;
+    box-shadow: 0 4px 6px white;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.Vision:hover{
+
+    transform: scale(1.05);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+
+}
+.mission {
+    font-size: 30px;
+    text-align: center;
+    color: white;
+    background: dodgerblue;
+    border: 1px solid black;
+    border-radius: 18px;
+    padding: 10px;
+    box-shadow: 0 4px 6px navy;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.mission:hover{
+
+    transform: scale(1.05);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+
+}
+.about {
+    font-size: 20px;
+    text-align: center;
+    background:white;
+    color: navy;
+    border: 1px solid black;
+    border-radius: 18px;
+    padding: 15px;
+    box-shadow: 0 4px 6px dodgerblue;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.about:hover{
+
+    transform: scale(1.05);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+
+}
+footer {
+    background-color: dodgerblue;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 14px;
+}
+
+
+
+
+
+

@@ -1,0 +1,177 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family:'Times New Roman', Times, serif;
+    background-image: url('background.jpg');
+    background-size: cover;
+    animation: change 20s infinite ease-in-out;
+}
+@keyframes change{
+    10%
+    {
+        background-image: url('background2.jpg');
+    }
+    20%
+    {
+        background-image: url('background3.jpg');
+    } 
+}
+
+.navbar {
+    position: sticky;
+    top: 0; 
+    width: 100%; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: dodgerblue;
+    padding: 45px 0px;
+   
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    
+}
+
+.blue-text {
+    color: white;
+    font-size: 40px;
+    
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0;
+    margin: 0;
+}
+
+.navbar ul li {
+    display: inline;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: navy;
+    font-size: 20px;
+    font-weight: 500;
+    padding: 10px 15px;
+    transition: 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+#active {
+    background-color: yellow;
+    padding: 10px ;
+    border-radius: 5px;
+}
+
+
+#call {
+    color: navy;
+    font-weight: bold;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.search-bar input {
+    padding: 10px;
+    border: 1px solid white;
+    border-radius: 6px;
+    outline: none;
+}
+
+.search-bar button {
+    padding: 8px 10px;
+    border: none;
+    background-color: navy;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-bar button:hover {
+    background-color: white;
+    color: navy;
+}
+.sign-in-button {
+    position: absolute;
+    top: 0px;
+    right: 0px;
+    background-color: navy;
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: 0.3s;
+   
+}
+
+.channeling {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 50px ;
+    background-color: dodgerblue;
+    color: white;
+}
+
+.channeling .details-text {
+    max-width: 50%;
+}
+
+.channeling h1 {
+    font-size: 50px;
+    
+}
+
+.channeling h2 {
+    font-size: 24px;
+    margin-top: 10px;
+}
+
+.channeling h3 {
+    font-size: 18px;
+    margin-top: 20px;
+    line-height: 1.5;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.channeling .btn {
+    background-color: navy;
+    color: white;
+    border: none;
+    padding:  40px;
+    font-size: 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.dr-image img {
+    width: 1000px;
+    border-radius: 5px;
+}
+
+
+footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    font-size: 14px;
+}

@@ -1,0 +1,108 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-image: url('background.jpeg');
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.navbar {
+    width: 100%;
+    background-color: dodgerblue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.blue-text {
+    color: white;
+}
+
+/* Navbar Links */
+.navbar ul {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: navy;
+    font-size: 20px;
+    padding: 10px 15px;
+    transition: color 0.3s;
+}
+
+.navbar ul li a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+#call {
+    font-weight: bold;
+}
+
+
+.form-container {
+    background-color: dodgerblue;
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 50%;
+    margin-top: 20px;
+}
+
+
+h2 {
+    text-align: center;
+    font-size: 50px;
+}
+
+h3 {
+    color: navy;
+    font-size: 30px;
+}
+
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid navy;
+    border-radius: 5px;
+}
+
+
+.submit-btn {
+    width: 100%;
+    padding: 10px;
+    background-color: navy;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.submit-btn:hover {
+    background-color: darkblue;
+}
